@@ -12,6 +12,7 @@
 
 **Sample queries/responses:-**
 
+
 **Q** \- Show work packages assigned to me  
 **Response-** 
 
@@ -27,32 +28,61 @@ OP-147: Finalize deployment script — Closed (100% done)
 
 OP-150: Prepare release notes — New (0% done)
 
-**Q \-** Summarize ticket OP-125  
+**س:** اعرض حزم العمل المخصصة لي
+**ج:** لديك 5 حزم عمل نشطة مخصصة:
+
+[OP-201](https://openproject.company.com/work_packages/201): ترحيل البيانات إلى EBS — قيد التنفيذ (55% مكتمل)
+
+OP-205: اختبار تكامل البيانات — جديد (0% مكتمل)
+
+OP-209: إعداد بيئة Azure — قيد التنفيذ (30% مكتمل)
+
+OP-212: مراجعة خطة الترحيل — مغلق (100% مكتمل)
+
+OP-215: تحديث وثائق المشروع — جديد (0% مكتمل)
+
+---
+**Q (English translation):** Show work packages assigned to me
+**A:** You have 5 active work packages assigned:
+
+[OP-201](https://openproject.company.com/work_packages/201): Data migration to EBS — In Progress (55% done)
+
+OP-205: Data integration testing — New (0% done)
+
+OP-209: Azure environment setup — In Progress (30% done)
+
+OP-212: Migration plan review — Closed (100% done)
+
+OP-215: Project documentation update — New (0% done)
+
+
+**Q \-** Summarize ticket OP-201  
 **R \-**  
-Ticket OP-125 — “Implement authentication module”
+Ticket OP-201 — “Data migration to EBS”
 
-Project: “Auriga Backend Refactor”
+Project: “Data Migration to EBS”
 
-Assignee: Himanshu Punetha
+Assignee: Irfan Khalid
 
-Status: In Progress (60%)
+Status: In Progress (55%)
 
-Description: Implement OAuth 2.0-based login and session management. Integrate with front-end token flow.
+Description: Migrate legacy data to Oracle EBS, ensure data integrity and mapping. Coordinate with EBS team for validation.
 
-Recent update: Code committed for token refresh logic. Pending testing.
+Recent update: Initial migration scripts completed. Validation in progress.
 
 Due date: Nov 10, 2025
+
 
 **Q \-** Which projects are currently on track?  
 **R** \- Based on schedule and completion rate, these projects are on track:
 
-* **Auriga Backend Refactor** — 70% complete, due Dec 15, 2025 
+* **Data Migration to EBS** — 70% complete, due Dec 15, 2025 
 
 * **Internal Tools Upgrade** — 50% complete, due Dec 5, 2025 
 
 Projects showing minor risk:
 
-* **GCP Migration** — 48% complete, slightly behind schedule 
+* **Azure Migration** — 48% complete, slightly behind schedule 
 
 **Q \-** Which OpenProject projects are delayed?  
 **R** \-
@@ -63,17 +93,15 @@ The following projects are behind schedule:
 
 * **Data Pipeline Revamp** — 65% complete, due Oct 28, 2025 (7 days overdue)
 
-**Q \-** What are the upcoming deadlines this week for the Auriga Backend Refactor project?
+**Q \-** What are the upcoming deadlines this week for the Data Migration to EBS project?
 
 **R** \-
 
 Upcoming work package deadlines (within next 7 days):
 
-* **OP-152:** API documentation update — due Nov 5
-
-* **OP-159:** Frontend performance testing — due Nov 7
-
-* **OP-160:** Client onboarding checklist — due Nov 9
+* **OP-222:** Data mapping validation — due Nov 5
+* **OP-229:** EBS integration testing — due Nov 7
+* **OP-230:** User acceptance checklist — due Nov 9
 
 **Q \-** List all active projects in OpenProject
 
@@ -81,29 +109,24 @@ Upcoming work package deadlines (within next 7 days):
 
 You have 6 active projects:
 
-1. Auriga Backend Refactor
-
-2. GCP Migration
-
+1. Data Migration to EBS
+2. Azure Migration
 3. Client Dashboard Redesign
-
 4. Data Pipeline Revamp
-
 5. Internal Tools Upgrade
+6. Cloud Migration
 
-6. QA Automation Setup
-
-**Q \-**  Summarize project ‘GCP Migration’ on OpenProject
+**Q \-**  Summarize project ‘Azure Migration’ on OpenProject
 
 **R**\-
 
-**Project:** GCP Migration
+**Project:** Azure Migration
 
 * **Progress:** 48% complete
 
 * **Work packages:** 12 total (5 completed, 4 in progress, 3 pending)
 
-* **Lead:** Abc Xyz  
+* **Lead:** Ahmad Saeed  
 * **Start date:** Sep 1, 2025
 
 * **Due date:** Dec 1, 2025
@@ -116,28 +139,29 @@ You have 6 active projects:
 
 Here are 3 critical or blocked tasks:
 
-* **OP-165:** Database migration script — *Blocked (dependency on cloud credentials)*
+* **OP-265:** Database migration script (Azure) — *Blocked (dependency on cloud credentials)*
 
-* **OP-169:** Integrate email notifications — *High Priority, not started*
+* **OP-269:** Integrate email notifications — *High Priority, not started*
 
-* **OP-172:** QA pipeline setup — *Blocked (missing test config)*
+* **OP-272:** QA pipeline setup — *Blocked (missing test config)*
 
-**Q \-** Show overdue work packages in the Auriga Backend Revamp project
+**Q \-** Show overdue work packages in the Cloud Migration project
 
 **R-**
 
 There are 4 overdue work packages:
 
-* **OP-212**: Update data models — due Oct 30  
-* **OP-219**: Add logging support — due Oct 28  
-* **OP-221**: Add streaming support for responses — due Oct 31
+* **OP-312**: Update migration scripts — due Oct 30  
+* **OP-319**: Add logging support — due Oct 28  
+* **OP-321**: Add streaming support for responses — due Oct 31
 
 
-**Q \-** Show time tracking summary for "Auriga Backend Refactor" project
+
+**Q \-** Show time tracking summary for "Data Migration to EBS" project
 
 **R-**
 
-**Auriga Backend Refactor – Time Summary**
+**Data Migration to EBS – Time Summary**
 
 * **Estimated hours:** 120h
 
@@ -149,9 +173,23 @@ There are 4 overdue work packages:
 
 Breakdown by assignee:
 
-* Himanshu: 45h
+* Irfan: 45h
+* Ahmad: 32h
+* Samira: 21h
 
-* Sujan: 32h
+---
+**س:** ما هو ملخص الوقت لمشروع "ترحيل البيانات إلى EBS"؟
+**ج:**
 
-* Dinesh: 21h
+ملخص الوقت لمشروع "ترحيل البيانات إلى EBS":
+
+* الساعات المقدرة: 120 ساعة
+* الساعات المسجلة: 98 ساعة
+* المتبقي: 22 ساعة
+* الكفاءة: 81.7% مكتمل
+
+تفصيل حسب المكلفين:
+* عرفان: 45 ساعة
+* أحمد: 32 ساعة
+* سميرة: 21 ساعة
 

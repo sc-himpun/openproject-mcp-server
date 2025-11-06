@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "open-project-mcp-server": {
+      "type": "stdio",
+      "command": "C://Users//himanshu_punetha//Documents//openproject-mcp-server//.venv//Scripts//python.exe",
+      "args": [
+        "C://Users//himanshu_punetha//Documents//openproject-mcp-server//openproject-mcp.py"
+      ]
+    }
+  },
+  "inputs": []
+}
